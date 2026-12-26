@@ -10,7 +10,7 @@ function LoginForm() {
               <input className={styles.input} type="text" placeholder='نام کاربری' />
               <input className={styles.input} type="password" placeholder='رمز عبور' />
               <button className={styles.submit} type="button"> ورود   </button>
-              <a href="">ایجاد حساب کاربری </a>
+              <a href="#">ایجاد حساب کاربری </a>
       </form>
     </div>
   )

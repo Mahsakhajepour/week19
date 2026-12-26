@@ -13,7 +13,7 @@ function RegisterForm() {
         <input className={styles.input} type="password" placeholder="رمز عبور" />
         <input className={styles.input} type="password" placeholder="تکرار رمز عبور" />
         <button className={styles.submit} type="submit"> ثبت نام </button>
-        <a href="">حساب کاربری داری؟</a>
+        <a href="#">حساب کاربری داری؟</a>
       </form>
     </div>
   );

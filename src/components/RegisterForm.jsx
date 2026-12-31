@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
 import styles from "./AuthForm.module.css";
 import logo from "../assets/Union.png";
 function RegisterForm() {
@@ -13,7 +13,7 @@ function RegisterForm() {
         <input className={styles.input} type="password" placeholder="رمز عبور" />
         <input className={styles.input} type="password" placeholder="تکرار رمز عبور" />
         <button className={styles.submit} type="submit"> ثبت نام </button>
-        <a href="#">حساب کاربری داری؟</a>
+        <Link to ="/login">حساب کاربری داری؟</Link>
       </form>
     </div>
   );

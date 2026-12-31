@@ -125,6 +125,7 @@ function ProductsPage() {
         <EditProductModal
           product={productToEdit}
           onClose={() => setProductToEdit(null)}
+          onEdited={() => setReload(reload + 1)}
         />
       )}
 

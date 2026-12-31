@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import styles from "./ProductsPage.module.css";
 import editIcon from "../assets/edit.svg";
 import deleteIcon from "../assets/trash.svg";
+import deleteImage from "../assets/Close.svg";
 import AddProductModal from "./AddProductModal";
 import EditProductModal from "./EditProductModal";
 
@@ -132,6 +133,7 @@ function ProductsPage() {
       {productToDelete && (
         <div className={styles.overlay}>
           <div className={styles.modal}>
+            <img className={styles.modalImage} src={deleteImage} alt="" />
             <p>آیا از حذف این محصول مطمئنید؟</p>
             <div className={styles.modalButtons}>
               <button className={styles.confirm} onClick={handleDelete}>
